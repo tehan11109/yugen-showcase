@@ -2,9 +2,9 @@
 
 # Yugen Solutions
 
-**Website for a creative and digital studio in Sri Lanka**
+**Website for a marketing agency that runs social media for hotels and restaurants**
 
-Case studies · services · journal
+Case studies · services · industries · careers
 
 ![Yugen Solutions: Home page](media/desktop.jpg)
 
@@ -22,28 +22,28 @@ Case studies · services · journal
 
 ## About the project
 
-Yugen Solutions rebrands businesses, builds their websites and runs their social media. Their own site is used behind ads, so it has to do more than look good: it puts real case studies, clear services and the owner's own articles in front of a visitor, so they can trust the studio before they get in touch. The look is deliberately plain, white and modern, so the client work carries the colour.
+Yugen Solutions is a marketing team for hospitality and food brands: they plan a storyline each month, shoot it, design the posts, publish them and report on what worked. Their clients include a group of seven villas and resorts, a transit hotel with a rooftop bar, restaurants and an exporter, and they are now taking on clients in Australia. The site is black and white with one yellow accent, so the client photos carry the colour. The hero plays their real client content one frame at a time, like a phone story.
 
 ## What I built
 
 | | |
 |---|---|
-| **Case studies** | Each project has a headline, a facts row, the story, results, a client quote and a gallery. |
-| **Project list with preview** | A large-type list of every project; hovering a name shows its cover beside the cursor. |
-| **Filter by service** | The work page filters by brand identity, websites, social media and content production. |
-| **Written in markdown** | Case studies and articles are plain text files the owner writes, with no code to touch. |
-| **Journal** | Articles with reading time, related case studies and an RSS feed. |
-| **Search-ready** | Organization, CreativeWork and BlogPosting structured data, sitemap and Open Graph images. |
+| **Story-frame hero** | Real client photos and posts play like a phone story, with progress bars and tap to skip. |
+| **Case studies** | Each client has the challenge, the storyline, shoot photos and published posts. |
+| **Filter by industry** | The work page filters case studies by industry, such as hospitality or food. |
+| **The monthly cycle** | How we work shows the seven-step month as a dial that fills as you scroll. |
+| **Careers and contact** | Front-end forms that hand off to WhatsApp or email until a form service is connected. |
+| **Written in markdown** | Case studies and articles are plain text files, with structured data, a sitemap and RSS. |
 
 ## Screens
 
 <table>
 <tr>
-<td width="50%"><img src="media/index.jpg" alt="Project list with hover preview"><br><sub><b>Project list with hover preview</b></sub></td>
-<td width="50%"><img src="media/work.jpg" alt="Work, filterable by service"><br><sub><b>Work, filterable by service</b></sub></td>
+<td width="50%"><img src="media/work.jpg" alt="Work, filterable by industry"><br><sub><b>Work, filterable by industry</b></sub></td>
+<td width="50%"><img src="media/case.jpg" alt="Case study: Bloo Peacock Sygnature"><br><sub><b>Case study: Bloo Peacock Sygnature</b></sub></td>
 </tr>
 <tr>
-<td width="50%"><img src="media/case.jpg" alt="Case study: House of JC"><br><sub><b>Case study: House of JC</b></sub></td>
+<td width="50%"><img src="media/process.jpg" alt="How we work: the monthly cycle"><br><sub><b>How we work: the monthly cycle</b></sub></td>
 <td width="50%"><img src="media/mobile.jpg" alt="Home page on a phone"><br><sub><b>Home page on a phone</b></sub></td>
 </tr>
 </table>

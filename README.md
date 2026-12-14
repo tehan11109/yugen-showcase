@@ -2,7 +2,7 @@
 
 # Yugen Solutions
 
-**Website for a marketing agency that runs social media for hotels and restaurants**
+**Website for a full-service marketing agency, with scroll-driven motion**
 
 Case studies · services · industries · careers
 
@@ -22,15 +22,15 @@ Case studies · services · industries · careers
 
 ## About the project
 
-Yugen Solutions is a marketing team for hospitality and food brands: they plan a storyline each month, shoot it, design the posts, publish them and report on what worked. Their clients include a group of seven villas and resorts, a transit hotel with a rooftop bar, restaurants and an exporter, and they are now taking on clients in Australia. The site is black and white with one yellow accent, so the client photos carry the colour. The hero plays their real client content one frame at a time, like a phone story.
+Yugen Solutions is an outsourced marketing team for brands in any industry: they plan a storyline each month, shoot it, design the posts, publish them and report on what worked. Their case studies so far come from a group of seven villas and resorts, a transit hotel with a rooftop bar, restaurants and an exporter, and they are now taking on clients in Australia. The site is black and white with one yellow accent, so the client photos carry the colour. It moves as you scroll: headings rise in word by word, statements darken from grey to black, and photos change as each service passes.
 
 ## What I built
 
 | | |
 |---|---|
 | **Story-frame hero** | Real client photos and posts play like a phone story, with progress bars and tap to skip. |
+| **Scroll motion** | Headings rise in, text fills from grey to black, and the services list swaps its photo as you scroll. It all switches off for people who prefer reduced motion. |
 | **Case studies** | Each client has the challenge, the storyline, shoot photos and published posts. |
-| **Filter by industry** | The work page filters case studies by industry, such as hospitality or food. |
 | **The monthly cycle** | How we work shows the seven-step month as a dial that fills as you scroll. |
 | **Careers and contact** | Front-end forms that hand off to WhatsApp or email until a form service is connected. |
 | **Written in markdown** | Case studies and articles are plain text files, with structured data, a sitemap and RSS. |
@@ -39,8 +39,12 @@ Yugen Solutions is a marketing team for hospitality and food brands: they plan a
 
 <table>
 <tr>
+<td width="50%"><img src="media/services.jpg" alt="Services: the photo changes as you scroll"><br><sub><b>Services: the photo changes as you scroll</b></sub></td>
 <td width="50%"><img src="media/work.jpg" alt="Work, filterable by industry"><br><sub><b>Work, filterable by industry</b></sub></td>
+</tr>
+<tr>
 <td width="50%"><img src="media/case.jpg" alt="Case study: Bloo Peacock Sygnature"><br><sub><b>Case study: Bloo Peacock Sygnature</b></sub></td>
+<td width="50%"><img src="media/industries.jpg" alt="Industries: names fill in as you scroll"><br><sub><b>Industries: names fill in as you scroll</b></sub></td>
 </tr>
 <tr>
 <td width="50%"><img src="media/process.jpg" alt="How we work: the monthly cycle"><br><sub><b>How we work: the monthly cycle</b></sub></td>
